@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "MCreator": {
+      "type": "http",
+      "url": "http://localhost:3025/mcp"
+    }
+  }
+}

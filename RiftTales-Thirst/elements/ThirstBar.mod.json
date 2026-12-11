@@ -1,0 +1,34 @@
+{
+  "_fv": 92,
+  "_type": "overlay",
+  "definition": {
+    "priority": "NORMAL",
+    "components": [
+      {
+        "type": "sprite",
+        "data": {
+          "sprite": "thirst_bar.png",
+          "spritesCount": 20,
+          "spriteIndex": {
+            "fixedValue": 0.0,
+            "name": "ThirstBarOverlayController"
+          },
+          "anchorPoint": "BOTTOM_CENTER",
+          "x": 222,
+          "y": 191,
+          "locked": false
+        }
+      }
+    ],
+    "baseTexture": "",
+    "overlayTarget": "Ingame",
+    "displayCondition": "ThirstBarDisplayOverlayIngame",
+    "gridSettings": {
+      "spacingX": 9,
+      "spacingY": 9,
+      "offsetX": 0,
+      "offsetY": 0,
+      "snapOnGrid": false
+    }
+  }
+}

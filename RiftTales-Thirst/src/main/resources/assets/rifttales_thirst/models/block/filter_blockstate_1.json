@@ -1,0 +1,6 @@
+{
+  "parent": "rifttales_thirst:custom/filter_particle",
+  "textures": {
+    "particle": "minecraft:block/oak_log"
+  }
+}

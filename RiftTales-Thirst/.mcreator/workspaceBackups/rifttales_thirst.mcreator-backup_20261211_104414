@@ -1,0 +1,545 @@
+{
+  "mod_elements": [
+    {
+      "name": "ThirstBar",
+      "type": "overlay",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "thirst_bar",
+      "metadata": {
+        "files": [
+          "src/main/java/thirst/mcreator/rifttalesthirst/client/screens/ThirstBarOverlay.java"
+        ]
+      },
+      "path": "~/HydrationModule"
+    },
+    {
+      "name": "ThirstBarDisplayOverlayIngame",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "thirst_bar_display_overlay_ingame",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/thirst/mcreator/rifttalesthirst/procedures/ThirstBarDisplayOverlayIngameProcedure.java"
+        ]
+      },
+      "path": "~/HydrationModule"
+    },
+    {
+      "name": "ThirstBarOverlayController",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "thirst_bar_overlay_controller",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "return_type": "number",
+        "files": [
+          "src/main/java/thirst/mcreator/rifttalesthirst/procedures/ThirstBarOverlayControllerProcedure.java"
+        ]
+      },
+      "path": "~/HydrationModule"
+    },
+    {
+      "name": "ThirstBarController",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "thirst_bar_controller",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/thirst/mcreator/rifttalesthirst/procedures/ThirstBarControllerProcedure.java"
+        ]
+      },
+      "path": "~/HydrationModule"
+    },
+    {
+      "name": "Hydration",
+      "type": "command",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "hydration",
+      "metadata": {
+        "files": [
+          "src/main/java/thirst/mcreator/rifttalesthirst/command/HydrationCommand.java"
+        ]
+      },
+      "path": "~/Commands"
+    },
+    {
+      "name": "ChangeHydrationState",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "change_hydration_state",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          }
+        ],
+        "files": [
+          "src/main/java/thirst/mcreator/rifttalesthirst/procedures/ChangeHydrationStateProcedure.java"
+        ]
+      },
+      "path": "~/Commands"
+    },
+    {
+      "name": "SetHydrationState",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "set_hydration_state",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          }
+        ],
+        "files": [
+          "src/main/java/thirst/mcreator/rifttalesthirst/procedures/SetHydrationStateProcedure.java"
+        ]
+      },
+      "path": "~/Commands"
+    },
+    {
+      "name": "GetHydrationState",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "get_hydration_state",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/thirst/mcreator/rifttalesthirst/procedures/GetHydrationStateProcedure.java"
+        ]
+      },
+      "path": "~/Commands"
+    },
+    {
+      "name": "Waterskin",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "waterskin",
+      "metadata": {
+        "files": [
+          "src/main/java/thirst/mcreator/rifttalesthirst/item/WaterskinItem.java",
+          "src/main/resources/assets/rifttales_thirst/models/item/waterskin.json"
+        ]
+      },
+      "path": "~/HydrationModule"
+    },
+    {
+      "name": "WaterskinPlayerFinishesUsingItem",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "waterskin_player_finishes_using_item",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/thirst/mcreator/rifttalesthirst/procedures/WaterskinPlayerFinishesUsingItemProcedure.java"
+        ]
+      },
+      "path": "~/HydrationModule"
+    },
+    {
+      "name": "WaterskinRightclicked",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "waterskin_rightclicked",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/thirst/mcreator/rifttalesthirst/procedures/WaterskinRightclickedProcedure.java"
+        ]
+      },
+      "path": "~/HydrationModule"
+    },
+    {
+      "name": "PotHanger",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "pot_hanger",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/rifttales_thirst/models/block/pot_hanger_3.json",
+          "src/main/resources/assets/rifttales_thirst/blockstates/pot_hanger.json",
+          "src/main/resources/assets/rifttales_thirst/models/block/pot_hanger_1.json",
+          "src/main/resources/assets/rifttales_thirst/models/block/pot_hanger.json",
+          "src/main/resources/assets/rifttales_thirst/models/block/pot_hanger_2.json",
+          "src/main/resources/data/rifttales_thirst/loot_tables/blocks/pot_hanger.json",
+          "src/main/java/thirst/mcreator/rifttalesthirst/block/PotHangerBlock.java",
+          "src/main/resources/assets/rifttales_thirst/models/block/pot_hanger_4.json",
+          "src/main/resources/assets/rifttales_thirst/models/item/pot_hanger.json",
+          "src/main/resources/assets/rifttales_thirst/models/block/pot_hanger_0.json"
+        ]
+      },
+      "path": "~/BoilingModule"
+    },
+    {
+      "name": "PotHangerOnBlockRightclicked",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "pot_hanger_on_block_rightclicked",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "blockstate",
+            "type": "blockstate"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/thirst/mcreator/rifttalesthirst/procedures/PotHangerOnBlockRightclickedProcedure.java"
+        ]
+      },
+      "path": "~/BoilingModule"
+    },
+    {
+      "name": "PotHangerBlockIsPlacedBy",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "pot_hanger_block_is_placed_by",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "blockstate",
+            "type": "blockstate"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/thirst/mcreator/rifttalesthirst/procedures/PotHangerBlockIsPlacedByProcedure.java"
+        ]
+      },
+      "path": "~/BoilingModule"
+    },
+    {
+      "name": "Pot",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "pot",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/rifttales_thirst/models/item/pot.json",
+          "src/main/resources/assets/rifttales_thirst/models/block/pot.json",
+          "src/main/java/thirst/mcreator/rifttalesthirst/block/PotBlock.java",
+          "src/main/resources/assets/rifttales_thirst/blockstates/pot.json",
+          "src/main/resources/data/rifttales_thirst/loot_tables/blocks/pot.json"
+        ]
+      },
+      "path": "~/BoilingModule"
+    },
+    {
+      "name": "ThirstTab",
+      "type": "tab",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "thirst_tab",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Filter",
+      "type": "animatedblock",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "filter",
+      "metadata": {
+        "files": [
+          "src/main/java/thirst/mcreator/rifttalesthirst/block/renderer/FilterDisplayItemRenderer.java",
+          "src/main/java/thirst/mcreator/rifttalesthirst/block/display/FilterDisplayItem.java",
+          "src/main/resources/assets/rifttales_thirst/models/block/filter_blockstate_2.json",
+          "src/main/java/thirst/mcreator/rifttalesthirst/block/FilterBlock.java",
+          "src/main/resources/assets/rifttales_thirst/models/block/filter_blockstate_6.json",
+          "src/main/java/thirst/mcreator/rifttalesthirst/block/entity/FilterTileEntity.java",
+          "src/main/resources/assets/rifttales_thirst/models/block/filter_blockstate_1.json",
+          "src/main/resources/assets/rifttales_thirst/models/block/filter_blockstate_4.json",
+          "src/main/java/thirst/mcreator/rifttalesthirst/block/renderer/FilterTileRenderer.java",
+          "src/main/java/thirst/mcreator/rifttalesthirst/block/model/FilterBlockModel.java",
+          "src/main/resources/assets/rifttales_thirst/blockstates/filter.json",
+          "src/main/resources/assets/rifttales_thirst/models/block/filter_blockstate_7.json",
+          "src/main/resources/assets/rifttales_thirst/models/block/filter_blockstate_3.json",
+          "src/main/resources/assets/rifttales_thirst/models/custom/filter_particle.json",
+          "src/main/resources/assets/rifttales_thirst/models/block/filter_blockstate_5.json",
+          "src/main/java/thirst/mcreator/rifttalesthirst/block/model/FilterDisplayModel.java",
+          "src/main/resources/assets/rifttales_thirst/models/item/filter.json",
+          "src/main/resources/assets/rifttales_thirst/models/block/filter_blockstate_0.json"
+        ]
+      },
+      "path": "~/FilteringModule"
+    },
+    {
+      "name": "FilterOnBlockRightclicked",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "filter_on_block_rightclicked",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "blockstate",
+            "type": "blockstate"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/thirst/mcreator/rifttalesthirst/procedures/FilterOnBlockRightclickedProcedure.java"
+        ]
+      },
+      "path": "~/FilteringModule"
+    },
+    {
+      "name": "PoplarLog",
+      "type": "externalregistryitem",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "poplar_log",
+      "metadata": {
+        "files": []
+      },
+      "path": "~/External block_item"
+    },
+    {
+      "name": "Rope",
+      "type": "externalregistryitem",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "rope",
+      "metadata": {
+        "files": []
+      },
+      "path": "~/External block_item"
+    }
+  ],
+  "variable_elements": [
+    {
+      "name": "Hydration",
+      "type": "number",
+      "scope": "player_persistent",
+      "value": "20.0"
+    },
+    {
+      "name": "LastExhaustion",
+      "type": "number",
+      "scope": "player_persistent",
+      "value": "0"
+    },
+    {
+      "name": "HydrationEnabled",
+      "type": "logic",
+      "scope": "player_persistent",
+      "value": "true"
+    }
+  ],
+  "sound_elements": [],
+  "tag_elements": {
+    "BLOCKS:minecraft:mineable/pickaxe": [
+      "~Pot@CUSTOM:Pot"
+    ],
+    "BLOCKS:minecraft:needs_iron_tool": [
+      "~Pot@CUSTOM:Pot"
+    ]
+  },
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "item.rifttales_thirst.waterskin": "Bukłak",
+      "block.rifttales_thirst.pot_hanger": "Wieszak",
+      "block.rifttales_thirst.pot": "Garnek",
+      "item_group.rifttales_thirst.thirst_tab": "§l§6[§9RiftTales§l§6] §ePragnienie",
+      "block.rifttales_thirst.filter": "Filter"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/thirst/mcreator/rifttalesthirst/util/AnimatedBlockRaycastGeometry.java",
+      "src/main/java/thirst/mcreator/rifttalesthirst/init/RifttalesThirstModBlockEntities.java",
+      "src/main/java/thirst/mcreator/rifttalesthirst/mixin/AnimatedBlockRaycastMixin.java",
+      "src/main/java/thirst/mcreator/rifttalesthirst/mixin/AnimatedBlockRaycastOutlineMixin.java",
+      "src/main/java/thirst/mcreator/rifttalesthirst/block/listener/ClientListener.java",
+      "src/main/java/thirst/mcreator/rifttalesthirst/RifttalesThirstMod.java",
+      "src/main/java/thirst/mcreator/rifttalesthirst/init/RifttalesThirstModTabs.java",
+      "src/main/resources/pack.mcmeta",
+      "src/main/java/thirst/mcreator/rifttalesthirst/network/RifttalesThirstModVariables.java",
+      "src/main/java/thirst/mcreator/rifttalesthirst/init/RifttalesThirstModItems.java",
+      "src/main/resources/META-INF/mods.toml",
+      "src/main/resources/rifttales_thirst.mixins.json"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": [
+      {
+        "name": "Commands",
+        "children": []
+      },
+      {
+        "name": "HydrationModule",
+        "children": []
+      },
+      {
+        "name": "BoilingModule",
+        "children": []
+      },
+      {
+        "name": "FilteringModule",
+        "children": []
+      },
+      {
+        "name": "External block_item",
+        "children": []
+      }
+    ]
+  },
+  "workspaceSettings": {
+    "modid": "rifttales_thirst",
+    "modName": "RiftTales-Thirst",
+    "version": "1.0.0",
+    "author": "MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [
+      "supplementaries",
+      "geckolib",
+      "backport"
+    ],
+    "currentGenerator": "forge-1.20.1",
+    "credits": "Created using mod maker MCreator - https://mcreator.net/about",
+    "modElementsPackage": "thirst.mcreator.rifttalesthirst"
+  },
+  "mcreatorVersion": 202600348716
+}

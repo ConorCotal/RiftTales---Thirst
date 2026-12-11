@@ -1,0 +1,9 @@
+{
+  "parent": "rifttales_thirst:custom/bowl_block_state_0",
+  "textures": {
+    "all": "rifttales_thirst:block/placeable_bowl",
+    "particle": "rifttales_thirst:block/placeable_bowl",
+    "1": "rifttales_thirst:block/placeable_bowl"
+  },
+  "render_type": "solid"
+}

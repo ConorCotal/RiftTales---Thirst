@@ -1,0 +1,10 @@
+{
+  "_fv": 92,
+  "_type": "command",
+  "definition": {
+    "commandName": "RiftTales",
+    "type": "STANDARD",
+    "permissionLevel": "4",
+    "argsxml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"args_start\" deletable=\"false\" x=\"-56\" y=\"87\"><next><block type=\"literal\"><field name=\"name\">Hydration</field><statement name=\"args\"><block type=\"entity\"><field name=\"name\">Player</field><field name=\"type\">player</field><statement name=\"args\"><block type=\"literal\"><field name=\"name\">Enabled</field><statement name=\"args\"><block type=\"logic\"><field name=\"name\">True_False</field><statement name=\"args\"><block type=\"call_procedure\"><field name=\"procedure\">ChangeHydrationState</field></block></statement></block></statement><next><block type=\"literal\"><field name=\"name\">Set</field><statement name=\"args\"><block type=\"number_default\"><field name=\"name\">Amount</field><statement name=\"args\"><block type=\"call_procedure\"><field name=\"procedure\">SetHydrationState</field></block></statement></block></statement><next><block type=\"literal\"><field name=\"name\">Get</field><statement name=\"args\"><block type=\"call_procedure\"><field name=\"procedure\">GetHydrationState</field></block></statement></block></next></block></next></block></statement></block></statement></block></next></block></xml>"
+  }
+}

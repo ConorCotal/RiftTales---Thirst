@@ -1,0 +1,9 @@
+{
+  "parent": "rifttales_thirst:custom/pot",
+  "textures": {
+    "all": "rifttales_thirst:block/pot",
+    "particle": "rifttales_thirst:block/pot",
+    "4": "rifttales_thirst:block/pot"
+  },
+  "render_type": "cutout"
+}

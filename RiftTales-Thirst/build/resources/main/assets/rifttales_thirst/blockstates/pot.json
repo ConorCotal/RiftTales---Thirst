@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "rifttales_thirst:block/pot"
+    },
+    "facing=east": {
+      "model": "rifttales_thirst:block/pot",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "rifttales_thirst:block/pot",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "rifttales_thirst:block/pot",
+      "y": 270
+    }
+  }
+}

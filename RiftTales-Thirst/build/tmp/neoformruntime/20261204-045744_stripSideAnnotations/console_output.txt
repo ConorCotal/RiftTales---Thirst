@@ -1,0 +1,18 @@
+--------------------------------------------------------------------------------
+
+Command-Line:
+ - C:\MCreator\jdk\bin\java.exe
+ - -jar
+ - C:\Users\Conor\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mergetool\1.1.7\3d41564f78f123d64573cae7948014baf3aaba3f\mergetool-1.1.7-fatjar.jar
+ - --strip
+ - --input
+ - C:\Users\Conor\.gradle\caches\neoformruntime\intermediate_results\rename_6a171186f0cde7e1cd2a8ee277fd88f0e3366cda_output.jar
+ - --output
+ - ./output.jar
+ - --data
+ - sas\forge.sas
+--------------------------------------------------------------------------------
+
+Input:  C:\Users\Conor\.gradle\caches\neoformruntime\intermediate_results\rename_6a171186f0cde7e1cd2a8ee277fd88f0e3366cda_output.jar
+Output: C:\Users\Conor\Desktop\RiftTales-Thirst\build\tmp\neoformruntime\20261204-045744_stripSideAnnotations\.\output.jar
+Data:   C:\Users\Conor\Desktop\RiftTales-Thirst\build\tmp\neoformruntime\20261204-045744_stripSideAnnotations\sas\forge.sas

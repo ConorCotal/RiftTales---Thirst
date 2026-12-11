@@ -1,0 +1,6 @@
+{
+  "parent": "rifttales_thirst:displaysettings/filter_stand.display.geo",
+  "textures": {
+    "particle": "minecraft:block/oak_log"
+  }
+}

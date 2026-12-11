@@ -1,0 +1,7 @@
+{
+  "parent": "rifttales_thirst:custom/waterskin",
+  "textures": {
+    "0": "rifttales_thirst:block/waterskin",
+    "particle": "rifttales_thirst:item/waterskin_icon"
+  }
+}

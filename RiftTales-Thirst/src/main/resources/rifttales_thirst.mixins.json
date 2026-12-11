@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "thirst.mcreator.rifttalesthirst.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "rifttales_thirst.refmap.json",
+  "mixins": [
+    "AnimatedBlockRaycastMixin"
+  ],
+  "client": [
+    "AnimatedBlockRaycastOutlineMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "minVersion": "0.8.4"
+}

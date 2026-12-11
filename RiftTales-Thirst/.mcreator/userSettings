@@ -1,0 +1,35 @@
+{
+  "workspacePanelIconSize": "DETAILS",
+  "workspacePanelSortType": "CREATED",
+  "workspacePanelSortAscending": true,
+  "projectBrowserState": {
+    "expandedPaths": [
+      "[, RiftTales-Thirst]",
+      "[, RiftTales-Thirst, Source (Gradle)]",
+      "[, RiftTales-Thirst, Source (Gradle), C:\\Users\\Conor\\Desktop\\RiftTales-Thirst\\src\\main\\java\\thirst]",
+      "[, RiftTales-Thirst, Source (Gradle), C:\\Users\\Conor\\Desktop\\RiftTales-Thirst\\src\\main\\java\\thirst, C:\\Users\\Conor\\Desktop\\RiftTales-Thirst\\src\\main\\java\\thirst\\mcreator]",
+      "[, RiftTales-Thirst, Source (Gradle), C:\\Users\\Conor\\Desktop\\RiftTales-Thirst\\src\\main\\java\\thirst, C:\\Users\\Conor\\Desktop\\RiftTales-Thirst\\src\\main\\java\\thirst\\mcreator, C:\\Users\\Conor\\Desktop\\RiftTales-Thirst\\src\\main\\java\\thirst\\mcreator\\rifttalesthirst]",
+      "[, RiftTales-Thirst, Resources (Gradle)]",
+      "[, RiftTales-Thirst, Resources (Gradle), C:\\Users\\Conor\\Desktop\\RiftTales-Thirst\\src\\main\\resources\\assets]",
+      "[, RiftTales-Thirst, Resources (Gradle), C:\\Users\\Conor\\Desktop\\RiftTales-Thirst\\src\\main\\resources\\assets, C:\\Users\\Conor\\Desktop\\RiftTales-Thirst\\src\\main\\resources\\assets\\rifttales_thirst]",
+      "[, RiftTales-Thirst, Resources (Gradle), C:\\Users\\Conor\\Desktop\\RiftTales-Thirst\\src\\main\\resources\\assets, C:\\Users\\Conor\\Desktop\\RiftTales-Thirst\\src\\main\\resources\\assets\\rifttales_thirst, C:\\Users\\Conor\\Desktop\\RiftTales-Thirst\\src\\main\\resources\\assets\\rifttales_thirst\\textures]",
+      "[, RiftTales-Thirst, Resources (Gradle), C:\\Users\\Conor\\Desktop\\RiftTales-Thirst\\src\\main\\resources\\assets, C:\\Users\\Conor\\Desktop\\RiftTales-Thirst\\src\\main\\resources\\assets\\rifttales_thirst, C:\\Users\\Conor\\Desktop\\RiftTales-Thirst\\src\\main\\resources\\assets\\rifttales_thirst\\textures, C:\\Users\\Conor\\Desktop\\RiftTales-Thirst\\src\\main\\resources\\assets\\rifttales_thirst\\textures\\block]"
+    ]
+  },
+  "leftDockState": {
+    "dockSizes": {
+      "project_browser": 280,
+      "local_history": 280
+    }
+  },
+  "rightDockState": {
+    "dockSizes": {}
+  },
+  "bottomDockState": {
+    "dockSizes": {
+      "console": 441,
+      "code_viewer": 300,
+      "debugger": 300
+    }
+  }
+}

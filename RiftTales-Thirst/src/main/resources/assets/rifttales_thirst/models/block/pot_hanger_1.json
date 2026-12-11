@@ -1,0 +1,10 @@
+{
+  "parent": "rifttales_thirst:custom/hanging_pot_state_0",
+  "textures": {
+    "all": "rifttales_thirst:block/hanger",
+    "particle": "minecraft:block/oak_log",
+    "4": "rifttales_thirst:block/pot",
+    "6": "rifttales_thirst:block/hanger"
+  },
+  "render_type": "cutout"
+}

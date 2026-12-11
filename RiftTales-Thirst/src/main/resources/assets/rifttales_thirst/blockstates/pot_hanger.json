@@ -1,0 +1,79 @@
+{
+  "variants": {
+    "facing=north,hanging_pot_state=0": {
+      "model": "rifttales_thirst:block/pot_hanger_0"
+    },
+    "facing=north,hanging_pot_state=1": {
+      "model": "rifttales_thirst:block/pot_hanger_1"
+    },
+    "facing=north,hanging_pot_state=2": {
+      "model": "rifttales_thirst:block/pot_hanger_2"
+    },
+    "facing=north,hanging_pot_state=3": {
+      "model": "rifttales_thirst:block/pot_hanger_3"
+    },
+    "facing=north,hanging_pot_state=4": {
+      "model": "rifttales_thirst:block/pot_hanger_4"
+    },
+    "facing=east,hanging_pot_state=0": {
+      "model": "rifttales_thirst:block/pot_hanger_0",
+      "y": 90
+    },
+    "facing=east,hanging_pot_state=1": {
+      "model": "rifttales_thirst:block/pot_hanger_1",
+      "y": 90
+    },
+    "facing=east,hanging_pot_state=2": {
+      "model": "rifttales_thirst:block/pot_hanger_2",
+      "y": 90
+    },
+    "facing=east,hanging_pot_state=3": {
+      "model": "rifttales_thirst:block/pot_hanger_3",
+      "y": 90
+    },
+    "facing=east,hanging_pot_state=4": {
+      "model": "rifttales_thirst:block/pot_hanger_4",
+      "y": 90
+    },
+    "facing=south,hanging_pot_state=0": {
+      "model": "rifttales_thirst:block/pot_hanger_0",
+      "y": 180
+    },
+    "facing=south,hanging_pot_state=1": {
+      "model": "rifttales_thirst:block/pot_hanger_1",
+      "y": 180
+    },
+    "facing=south,hanging_pot_state=2": {
+      "model": "rifttales_thirst:block/pot_hanger_2",
+      "y": 180
+    },
+    "facing=south,hanging_pot_state=3": {
+      "model": "rifttales_thirst:block/pot_hanger_3",
+      "y": 180
+    },
+    "facing=south,hanging_pot_state=4": {
+      "model": "rifttales_thirst:block/pot_hanger_4",
+      "y": 180
+    },
+    "facing=west,hanging_pot_state=0": {
+      "model": "rifttales_thirst:block/pot_hanger_0",
+      "y": 270
+    },
+    "facing=west,hanging_pot_state=1": {
+      "model": "rifttales_thirst:block/pot_hanger_1",
+      "y": 270
+    },
+    "facing=west,hanging_pot_state=2": {
+      "model": "rifttales_thirst:block/pot_hanger_2",
+      "y": 270
+    },
+    "facing=west,hanging_pot_state=3": {
+      "model": "rifttales_thirst:block/pot_hanger_3",
+      "y": 270
+    },
+    "facing=west,hanging_pot_state=4": {
+      "model": "rifttales_thirst:block/pot_hanger_4",
+      "y": 270
+    }
+  }
+}
